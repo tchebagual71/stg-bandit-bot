@@ -1,0 +1,22 @@
+{
+  "name": "stg-bandit-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that plays STG Bandit music in voice channels",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.17.0",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "opusscript": "^0.1.1",
+    "play-dl": "^1.9.7",
+    "tweetnacl": "^1.0.3"
+  }
+}
